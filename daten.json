@@ -1,0 +1,128 @@
+{
+ "firma": "AgriCo Lindauer Naturprodukte",
+ "firma_genitiv": "von AgriCo Lindauer Naturprodukte",
+ "stelle": "Assistenz der Geschäftsführung (m/w/d)",
+ "ort": "Lindau",
+ "plz": "39264",
+ "branche": "landwirtschaft",
+ "stelle_id": 1475,
+ "farbe_primary": "#3F7A14",
+ "farbe_secondary": "#76B82A",
+ "region_badge": "Lindau (Zerbst) & Umgebung",
+ "benefit_top": "Chance auf späteren Übergang in die Geschäftsführung",
+ "benefits": [
+  "Möglicher späterer Übergang in die Geschäftsführung",
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Eigenes, modernes Büro",
+  "Individuelle Weiterbildungsmöglichkeiten",
+  "Aktueller Fuhrpark mit intelligenter Technik",
+  "Junges Team und anspruchsvoller Standort",
+  "Platz für eigene Ideen in schöner Landschaft in der Mitte Deutschlands"
+ ],
+ "aufgaben": [
+  "Du übernimmst vielfältige Aufgaben in der Pflanzenproduktion, von der Bonitur über die Arbeitsorganisation bis zur Auswertung",
+  "Du entwickelst selbstständig eigene Projekte",
+  "Du arbeitest eng mit der Geschäftsführung zusammen",
+  "Du arbeitest auf rund 4.500 ha Acker- und Grünland mit intelligenten Technologien für einen besseren Pflanzenbau"
+ ],
+ "anforderung": "Du brennst für den Pflanzenbau und hast keine Scheu vor theoretischen Tätigkeiten. Du gehst teamfähig mit vielen Mitarbeitern um und entwickelst Projekte selbstständig.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Agrar-Studium",
+   "icon": "🎓",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung im Pflanzenbau",
+     "icon": "🌾"
+    },
+    {
+     "label": "Erfahrung in der Landwirtschaft allgemein",
+     "icon": "🚜"
+    },
+    {
+     "label": "Noch wenig Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Landwirtschaftliche Ausbildung / Meister / Techniker",
+   "icon": "🚜",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung im Pflanzenbau",
+     "icon": "🌾"
+    },
+    {
+     "label": "Erfahrung in der Landwirtschaft allgemein",
+     "icon": "🚜"
+    },
+    {
+     "label": "Noch wenig Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Studium in anderem Fach",
+     "icon": "🎓"
+    },
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📐"
+    },
+    {
+     "label": "Quereinstieg mit Begeisterung für Pflanzenbau",
+     "icon": "🌱"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "4.500 ha",
+    "label": "Acker- und Grünland"
+   },
+   {
+    "zahl": "Sand bis Ton",
+    "label": "Bodenspektrum"
+   }
+  ],
+  "text": "AgriCo Lindauer Naturprodukte wirtschaftet am Fuß des Flämings auf rund 4.500 ha Acker- und Grünland. Das Bodenspektrum reicht vom Sand über Lehm bis zum Ton, und das Team setzt intelligente Technologien für einen besseren Pflanzenbau ein."
+ },
+ "kunde_tab": "166 AgriCo Lindau",
+ "quelle": "https://agrico-lindau.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-maehdrescher.jpg",
+ "bilder": [
+  "img/portal/lp-01-pflanzenschutz.jpg",
+  "img/portal/lp-02-gruenland-mahd.jpg",
+  "img/portal/lp-03-versuchsparzellen.jpg",
+  "img/portal/lp-04-bonitur-ruebe.jpg",
+  "img/portal/lp-05-lindau-burg.jpg",
+  "img/portal/lp-06-bonitur-getreide.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Lindau (39264)"
+ },
+ "meta_geo": [
+  "Deetzer Straße 57, 39264 Lindau"
+ ]
+}
