@@ -25,7 +25,7 @@
   "Du arbeitest eng mit der Geschäftsführung zusammen",
   "Du arbeitest auf rund 4.500 ha Acker- und Grünland mit intelligenten Technologien für einen besseren Pflanzenbau"
  ],
- "anforderung": "Du brennst für den Pflanzenbau und hast keine Scheu vor theoretischen Tätigkeiten. Du gehst teamfähig mit vielen Mitarbeitern um und entwickelst Projekte selbstständig.",
+ "anforderung": "Du brennst für den Pflanzenbau und hast keine Scheu vor theoretischen Tätigkeiten. Du gehst teamfähig mit vielen Mitarbeitenden um und entwickelst Projekte selbstständig.",
  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
  "fachrichtungen": [
   {
@@ -62,7 +62,8 @@
      "label": "Noch wenig Berufserfahrung",
      "icon": "🌱"
     }
-   ]
+   ],
+   "anzeige": "Landwirtschaftliche Ausbildung / Meister / Techniker (m/w/d)"
   },
   {
    "label": "Anderer Bereich",
