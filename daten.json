@@ -8,7 +8,7 @@
  "stelle_id": 1475,
  "farbe_primary": "#3F7A14",
  "farbe_secondary": "#76B82A",
- "region_badge": "Lindau (Zerbst) & Umgebung",
+ "region_badge": "Lindau (Zerbst), Sachsen-Anhalt",
  "benefit_top": "Chance auf späteren Übergang in die Geschäftsführung",
  "benefits": [
   "Möglicher späterer Übergang in die Geschäftsführung",
@@ -25,7 +25,7 @@
   "Du arbeitest eng mit der Geschäftsführung zusammen",
   "Du arbeitest auf rund 4.500 ha Acker- und Grünland mit intelligenten Technologien für einen besseren Pflanzenbau"
  ],
- "anforderung": "Du brennst für den Pflanzenbau und hast keine Scheu vor theoretischen Tätigkeiten. Du gehst teamfähig mit vielen Mitarbeitenden um und entwickelst Projekte selbstständig.",
+ "anforderung": "Du hast eine landwirtschaftliche Ausbildung, ergänzt durch Fachschule, Meister (m/w/d) oder Studium, und brennst für den Pflanzenbau. Du hast keine Scheu vor theoretischen Tätigkeiten, gehst teamfähig mit vielen Mitarbeitenden um und entwickelst Projekte selbstständig.",
  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
  "fachrichtungen": [
   {
@@ -64,24 +64,6 @@
     }
    ],
    "anzeige": "Landwirtschaftliche Ausbildung / Meister / Techniker (m/w/d)"
-  },
-  {
-   "label": "Anderer Bereich",
-   "icon": "🔄",
-   "qualifikationen": [
-    {
-     "label": "Studium in anderem Fach",
-     "icon": "🎓"
-    },
-    {
-     "label": "Ausbildung in anderem Beruf",
-     "icon": "📐"
-    },
-    {
-     "label": "Quereinstieg mit Begeisterung für Pflanzenbau",
-     "icon": "🌱"
-    }
-   ]
   }
  ],
  "fuehrerschein_optionen": [
